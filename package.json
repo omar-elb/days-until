@@ -1,12 +1,20 @@
 {
-  "name": "days-until",
+  "name": "@omar-elb/days-until",
   "version": "1.0.0",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "description": "Calculate days until/since any date with human-friendly messages",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omar-elb/days-until.git"
+  },
+  "keywords": ["date", "countdown", "days", "calendar", "time", "birthday"],
+  "author": "omar-elb",
+  "license": "ISC"
 }
