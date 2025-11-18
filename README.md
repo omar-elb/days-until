@@ -3,24 +3,26 @@
 Calculate how many days until (or since) any date with friendly, human-readable messages!
 
 ## Installation
+
 ```bash
-npm install days-until
+npm i @omar-elb/days-until
 ```
 
 ## Usage
+
 ```javascript
-const { daysUntil, nextBirthday, getCountdown } = require('days-until');
+const { daysUntil, nextBirthday, getCountdown } = require("days-until");
 
 // Simple usage
-console.log(daysUntil('2025-12-25', 'Christmas'));
+console.log(daysUntil("2025-12-25", "Christmas"));
 // Output: "📅 38 days until Christmas"
 
 // Birthday countdown
-console.log(nextBirthday('1995-06-15'));
+console.log(nextBirthday("1995-06-15"));
 // Output: "📅 7 months until your 30th birthday"
 
 // Detailed countdown
-const countdown = getCountdown('2025-12-31');
+const countdown = getCountdown("2025-12-31");
 console.log(countdown);
 // { days: 44, isPast: false, isFuture: true, isToday: false, ... }
 ```
@@ -36,28 +38,34 @@ console.log(countdown);
 ## API
 
 ### `daysUntil(targetDate, eventName)`
+
 Returns a friendly message about the date.
 
 ### `calculateDays(targetDate)`
+
 Returns the number of days (positive for future, negative for past).
 
 ### `getCountdown(targetDate)`
+
 Returns detailed countdown object.
 
 ### `nextBirthday(birthDate)`
+
 Returns message about next birthday.
 
 ### `calculateAge(birthDate)`
+
 Returns current age in years.
 
 ## Examples
+
 ```javascript
-daysUntil('2025-11-18', 'Exam');
+daysUntil("2025-11-18", "Exam");
 // "⏰ Exam is TOMORROW!"
 
-daysUntil('2025-11-17', 'Today');
+daysUntil("2025-11-17", "Today");
 // "🎉 Today is TODAY!"
 
-daysUntil('2025-11-10', 'Meeting');
+daysUntil("2025-11-10", "Meeting");
 // "⏮️ Meeting was 7 days ago"
 ```

@@ -1,6 +1,6 @@
 {
   "name": "@omar-elb/days-until",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "files": [
     "index.js",
     "README.md"
